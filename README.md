@@ -7,6 +7,10 @@ OpenPocket is a lightweight, open-source toolbox for formatting JSON, cleaning t
 **Use the app:** [OpenPocket on GitHub Pages](https://fawzankhan-404.github.io/browser-everyday-toolkit/)  
 **Source:** [Fawzankhan-404/browser-everyday-toolkit](https://github.com/Fawzankhan-404/browser-everyday-toolkit)
 
+## Related project
+
+[LeanBrowse — Agent Browser Workflow](https://github.com/Fawzankhan-404/agent-browser-workflow) is a separate reusable skill for AI agents that need to inspect websites efficiently. It complements OpenPocket but does not duplicate this browser tools app.
+
 ## Tools
 
 | Tool | What it does |
