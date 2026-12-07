@@ -4,8 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fb">
-  <meta name="description" content="A free, open-source toolbox for everyday web tasks. Private by design: your data stays in your browser.">
-  <title>OpenPocket — useful tools, kept private</title>
+  <meta name="description" content="Free online JSON formatter, text cleaner, URL and Base64 encoder, password and UUID generator, timestamp converter, and SHA-256 tool. Private and local-first.">
+  <meta name="keywords" content="free online tools, JSON formatter, JSON validator, text cleaner, URL encoder, Base64 encoder, password generator, UUID generator, Unix timestamp converter, SHA-256, privacy-first browser tools, offline tools">
+  <meta name="author" content="Fawzan Khan">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenPocket">
+  <meta property="og:title" content="OpenPocket — Free Private Online Tools">
+  <meta property="og:description" content="Format JSON, clean text, encode URLs, generate passwords and UUIDs, convert timestamps, and hash text in your browser. No account or uploads.">
+  <meta property="og:url" content="https://fawzankhan-404.github.io/browser-everyday-toolkit/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpenPocket — Free Private Online Tools">
+  <meta name="twitter:description" content="Useful browser tools for JSON, text, URLs, passwords, timestamps, and hashes. Your input stays on your device.">
+  <link rel="canonical" href="https://fawzankhan-404.github.io/browser-everyday-toolkit/">
+  <title>Free Online JSON, Text &amp; Developer Tools — OpenPocket</title>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"OpenPocket","applicationCategory":"DeveloperApplication","operatingSystem":"Any device with a modern browser","description":"Free, privacy-first browser tools for JSON, text, URL and Base64 encoding, password and UUID generation, timestamps, and SHA-256 hashing.","url":"https://fawzankhan-404.github.io/browser-everyday-toolkit/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -25,11 +40,26 @@
     </aside>
     <section class="content">
       <div class="hero">
-        <div><p class="eyebrow">A little more useful internet</p><h1>Everyday tools.<br><span>Nothing to install.</span></h1><p class="hero-copy">Small, practical utilities for the moments you need them. Free, open source, and private by default.</p></div>
+        <div><p class="eyebrow">A little more useful internet</p><h1>Free online tools.<br><span>Private by design.</span></h1><p class="hero-copy">Format JSON, clean text, encode URLs, generate passwords and UUIDs, convert timestamps, and hash text. Free, open source, and processed in your browser.</p></div>
         <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="art-card card-one">{ }</div><div class="art-card card-two">Aa</div><div class="art-card card-three">⌁</div><div class="art-core">◈</div></div>
       </div>
       <div class="tool-heading"><div><p class="eyebrow">THE TOOLBOX</p><h2 id="tool-title">Choose a tool</h2></div><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="tool-search" type="search" placeholder="Find a tool…" aria-label="Search tools"></label></div>
       <div id="tool-grid" class="tool-grid"></div>
+      <section class="tool-directory" aria-labelledby="directory-title">
+        <h2 id="directory-title">Free browser tools</h2>
+        <p>OpenPocket brings common text and developer utilities together in one lightweight page. Your input stays on your device.</p>
+        <ul>
+          <li><strong>JSON formatter and validator</strong> — make JSON readable or compact it for sharing.</li>
+          <li><strong>Text cleaner</strong> — change letter case, trim lines, and count words and characters.</li>
+          <li><strong>URL encoder and decoder</strong> — encode or decode URL components safely.</li>
+          <li><strong>Base64 encoder and decoder</strong> — convert UTF-8 text to and from Base64.</li>
+          <li><strong>Password generator</strong> — generate random passwords locally with Web Crypto.</li>
+          <li><strong>UUID v4 generator</strong> — create random identifiers in your browser.</li>
+          <li><strong>Unix timestamp converter</strong> — convert seconds to local date and time, and back.</li>
+          <li><strong>SHA-256 text hash</strong> — calculate a digest with the browser's Web Crypto API.</li>
+        </ul>
+      </section>
+      <noscript><p class="noscript-note">OpenPocket needs JavaScript enabled to run its browser tools. Your text is processed locally and is not uploaded.</p></noscript>
       <section id="tool-panel" class="tool-panel" hidden aria-live="polite"></section>
       <footer><span>Open source · No account · No uploads</span><span>Built to work offline after your first visit</span></footer>
     </section>
