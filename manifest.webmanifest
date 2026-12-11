@@ -1,1 +1,17 @@
-{"name":"OpenPocket — Everyday Toolbox","short_name":"OpenPocket","start_url":"./","display":"standalone","background_color":"#f5f7f6","theme_color":"#147d5a","description":"Private, browser-based tools for everyday tasks."}
+{
+  "name": "OpenPocket — Everyday Toolbox",
+  "short_name": "OpenPocket",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#147d5a",
+  "description": "Private, browser-based tools for everyday tasks.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
