@@ -8,7 +8,7 @@
   "description": "Private, browser-based tools for everyday tasks.",
   "icons": [
     {
-      "src": "openpocket-mark.svg",
+      "src": "openpocket-toolkit.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
